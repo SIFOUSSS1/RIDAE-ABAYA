@@ -1,0 +1,13 @@
+{
+  "name": "ridae-abaya-store",
+  "version": "63.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check storefront-cart.js && node --check assets-merged-js-b32971505f.js && node --check assets-merged-js-c027f3c0ea.js && node --check assets-merged-js-b42e32d36b.js && node --check assets-merged-js-c88b30d8e8.js && node --check assets-merged-js-fc1353914d.js"
+  },
+  "description": "RIDAE ABAYA V63 \u2014 Render cart/catalog repair and variant validation",
+  "engines": {
+    "node": ">=18"
+  }
+}
